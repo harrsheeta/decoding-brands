@@ -1,0 +1,226 @@
+{
+ "music/ts-DHzC4VVmolk-1034.mp3": {
+  "remote": "https://audiocdn.epidemicsound.com/lqmp3/01KK2KD5MJCDE1V6S7NAEEGWB8.mp3",
+  "provider": "Epidemic Sound"
+ },
+ "music/ts-MGRTpIyJRIk-0100.mp3": {
+  "remote": "https://audiocdn.epidemicsound.com/lqmp3/01KTEVANXVYYP275YVWTNAG2AE.mp3",
+  "provider": "Epidemic Sound"
+ },
+ "music/ts-dbM8AMmEdgY-0100.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/96/c0/2196c0b7-86a0-ae22-9505-6d97dd2dd143/mzaf_8467510106241235169.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/premiere/1684041219?i=1684041220&uo=4"
+ },
+ "suggested/trust-don-t-rust": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/28/f5/c328f554-a999-a8af-0bb7-96ae5ea6fc59/mzaf_4322338128970206472.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/trust-dont-rust/1519786271?i=1519786273&uo=4"
+ },
+ "suggested/mist": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/4c/67/14/4c671497-5543-5950-27f1-21786d5b1753/mzaf_13407060817978203772.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/mist/1546945066?i=1546945072&uo=4"
+ },
+ "suggested/goliath": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/59/2f/99592f19-4b38-7cc3-4654-19c3dde422ea/mzaf_2934665210739486242.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/goliath/1519786271?i=1519786276&uo=4"
+ },
+ "suggested/type-e": {
+  "remote": "https://audiocdn.epidemicsound.com/lqmp3/01KK63Y6G761YJTNY843YCV2C2.mp3",
+  "provider": "Epidemic Sound"
+ },
+ "suggested/ambivalence": {
+  "remote": "https://audiocdn.epidemicsound.com/lqmp3/01KK86QP9K744BBG1F6XDBEHDP.mp3",
+  "provider": "Epidemic Sound"
+ },
+ "suggested/axon-terminal": {
+  "remote": "https://audiocdn.epidemicsound.com/lqmp3/01KTGG194974EQACCCDQ72SGGC.mp3",
+  "provider": "Epidemic Sound"
+ },
+ "music/clip-01.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/d1/e5/74d1e51d-025e-37ce-5cc5-5e4b061723e4/mzaf_6091423060157620658.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/court-scheme/1812904433?i=1812904434&uo=4"
+ },
+ "music/clip-02.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/f6/b1/28f6b184-e7e5-7edf-db3b-6fd710b59f7a/mzaf_9134288411394313021.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/in-the-dark/1760544358?i=1760544359&uo=4"
+ },
+ "music/clip-03.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/41/27/b641278c-78a3-fb01-42df-304dfa4bd336/mzaf_8550436037715275616.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/the-hidden-thread/1851990867?i=1851990868&uo=4"
+ },
+ "music/clip-04.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/b6/bc/2eb6bc45-74fc-7508-0e9f-4cafa88e6cdb/mzaf_8427864828022565309.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/theater-magnus/1768646615?i=1768646616&uo=4"
+ },
+ "music/clip-05.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c4/a2/8e/c4a28e60-4fee-e035-a519-f080cd8d241b/mzaf_14532678178131951171.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/%D7%90%D7%95%D7%95%D7%90%D7%A0%D7%92%D7%90%D7%A8%D7%93-66/1403262977?i=1403262985&uo=4"
+ },
+ "music/clip-06.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/15/37/901537cb-9ef6-e7d3-6285-dda084401d37/mzaf_13427620032359796642.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/assez-vif-tr%C3%A8s-rythm%C3%A9/1747428614?i=1747428618&uo=4"
+ },
+ "music/clip-07.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/a9/12/64a9128d-20ba-d7cb-5e6d-bd6ef62fc8b0/mzaf_6876406595865225425.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/cryonic/6786228536?i=6786228773&uo=4"
+ },
+ "music/clip-08.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/11/6c/9a116c93-92ee-21c0-24a6-318921ac72f3/mzaf_11938368635925890311.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/eureka/1713765356?i=1713765360&uo=4"
+ },
+ "music/clip-09.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/60/ef/6860efff-9ae5-567c-a49e-961f6dfac0f7/mzaf_17566747239740244088.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/hot-for-a-min-instrumental-version/1546358612?i=1546358738&uo=4"
+ },
+ "music/clip-10.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/12/98/fe12988d-55f6-4add-ed47-c45c5fba4891/mzaf_4526701100494945515.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/rise-again/6771286145?i=6771286146&uo=4"
+ },
+ "music/clip-11.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/5b/4d/ce5b4d82-fb8b-93a6-0811-268375aa23fc/mzaf_9272122718651044983.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/another-round-feat-oren-tsor/1659360450?i=1659360451&uo=4"
+ },
+ "music/clip-12.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/9a/b4/3e9ab419-f483-94a1-2f0a-d5e631a1684b/mzaf_9334560809146981124.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/army-of-pumpkins/1655139837?i=1655139842&uo=4"
+ },
+ "music/clip-13.mp3": {
+  "remote": "https://audiocdn.epidemicsound.com/lqmp3/01KJSDC94AK572F9K4YKEMNCMY.mp3",
+  "provider": "Epidemic Sound"
+ },
+ "music/clip-14.mp3": {
+  "remote": "https://audiocdn.epidemicsound.com/lqmp3/01KTHQG7CV27RSFV8RKJE6Y265.mp3",
+  "provider": "Epidemic Sound"
+ },
+ "music/clip-15.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/44/08/a54408c6-5925-ab68-9113-0b066544cecf/mzaf_15902262066682016762.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/confidence/1772531976?i=1772531977&uo=4"
+ },
+ "music/clip-16.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/6d/8c/b46d8cb7-8a0b-eb9f-e996-35b28f25f90e/mzaf_12854631294824674760.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/continent/1765545206?i=1765546414&uo=4"
+ },
+ "music/clip-18.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/a0/e5/44a0e5d1-b1ab-cb52-aa77-2f19343f9d1c/mzaf_3519868649524791860.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/fa-fa-fa-fa/1639864055?i=1639864059&uo=4"
+ },
+ "music/clip-19.mp3": {
+  "remote": "https://audiocdn.epidemicsound.com/lqmp3/01KTJEY3KDX6TY72J1NM3W93MG.mp3",
+  "provider": "Epidemic Sound"
+ },
+ "music/clip-20.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/ff/1b/82ff1b9d-86bd-dbc8-2d07-a9668c357ab8/mzaf_16486184209056072805.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/funky-little-beat/333800847?i=333801869&uo=4"
+ },
+ "music/clip-21.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/85/86/2b858675-52c2-7967-cc36-576d82813e67/mzaf_12597111899402433780.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/fur/1872034314?i=1872034318&uo=4"
+ },
+ "music/clip-22.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/bc/3c/31bc3c9c-d40f-bbf5-5f67-a3c009422682/mzaf_473130608444034743.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/glimpse/6804631891?i=6804632162&uo=4"
+ },
+ "music/clip-23.mp3": {
+  "remote": "https://audiocdn.epidemicsound.com/lqmp3/01KTECPRT0VFQ4J5FA1XF2DBH3.mp3",
+  "provider": "Epidemic Sound"
+ },
+ "music/clip-25.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/44/fc/3044fcd8-3ddd-f461-e75f-93cda2c881da/mzaf_6182002109801937050.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/laurel-oak/1516380764?i=1516380768&uo=4"
+ },
+ "music/clip-26.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a5/af/f4/a5aff494-d58d-8a92-58ad-7ec644403f2a/mzaf_2506990705658204258.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/leopards-stalk/1537053513?i=1537053787&uo=4"
+ },
+ "music/clip-27.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/fe/7b/d9fe7b40-7d89-6393-8bf6-2bd065005819/mzaf_2298340476140840796.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/lifes-journey-begins/1688711131?i=1688711132&uo=4"
+ },
+ "music/clip-28.mp3": {
+  "remote": "https://audiocdn.epidemicsound.com/lqmp3/01KJZSWP08KZD5CH16TW496N9Y.mp3",
+  "provider": "Epidemic Sound"
+ },
+ "music/clip-29.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/34/02/a93402ff-b913-e6ad-c89f-6ede8dd8461a/mzaf_14021763366935861890.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/majestic-madness/1892800267?i=1892800268&uo=4"
+ },
+ "music/clip-30.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/f0/ed/03/f0ed0310-fa99-54da-ed62-3a226762488b/mzaf_676064159386509070.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/merge/1451615798?i=1451615805&uo=4"
+ },
+ "music/clip-31.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/65/12/5465122a-f5f0-0c7b-2251-be76455c644d/mzaf_14601601340032443861.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/murder-on-the-artlist-express/1734099750?i=1734099751&uo=4"
+ },
+ "music/clip-32.mp3": {
+  "remote": "https://audiocdn.epidemicsound.com/lqmp3/01KTJKHZ233AGVPJP7Q5FCWH1C.mp3",
+  "provider": "Epidemic Sound"
+ },
+ "music/clip-33.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/21/ce/4621cec2-675f-59d8-a00b-421086ec1d11/mzaf_4665251432682447940.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/pianissimo/1813857495?i=1813857497&uo=4"
+ },
+ "music/clip-34.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/60/c8/56/60c85677-57b3-f886-7b91-0fb9982a06ba/mzaf_3766464303879615069.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/run-with-the-wolves/1681275993?i=1681275994&uo=4"
+ },
+ "music/clip-35.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/2c/d3/ff2cd3a4-a7a5-c6ee-7407-5ed374c0d30e/mzaf_14359553117543519666.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/sepia/1888915043?i=1888915044&uo=4"
+ },
+ "music/clip-36.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/7e/ee/507eeeb1-5223-b0dc-4127-59f0f7383c04/mzaf_13262447783130269963.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/string-quartet-in-c-major-op-33-no-3-the-bird-finale/1878087134?i=1878087135&uo=4"
+ },
+ "music/clip-37.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c4/d5/3c/c4d53c67-c621-f2d4-60c1-84019a14a3d3/mzaf_15873098532468435484.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/the-sin/1702324098?i=1702324099&uo=4"
+ },
+ "music/clip-38.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/c8/c3/bbc8c31f-7524-3f96-391b-728ee8ed3c51/mzaf_9546091013950427925.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/venture/1810409892?i=1810409893&uo=4"
+ },
+ "music/clip-39.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c1/79/23/c1792383-929d-7205-c76f-a029e5bc8c1f/mzaf_14671239129824585800.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/violin-concerto-in-g-minor-rv-315-the-four-seasons/1586099244?i=1586099252&uo=4"
+ },
+ "music/clip-40.mp3": {
+  "remote": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/bc/e0/cfbce08c-0f32-f00a-9970-aa8d2de98eeb/mzaf_8859488509000788916.plus.aac.p.m4a",
+  "provider": "Apple Music",
+  "previewPage": "https://music.apple.com/us/album/what-floor/1659301163?i=1659301164&uo=4"
+ }
+}

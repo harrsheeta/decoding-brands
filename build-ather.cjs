@@ -31,4 +31,4 @@ for (const [before,after] of changes) {
 }
 fs.mkdirSync('dist',{recursive:true});
 for (const dir of ['assets','prompts']) fs.cpSync(dir,'dist/'+dir,{recursive:true});
-fs.writeFileSync('dist/index.html',source);
+require("./optimize.cjs")(source);

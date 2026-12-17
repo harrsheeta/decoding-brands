@@ -1,0 +1,16 @@
+<style>
+#boot{position:fixed;inset:0;z-index:2147483647;display:grid;place-content:center;justify-items:center;background:radial-gradient(ellipse at center,#103e2e,#08291e 76%);color:#ffca80;transition:opacity .18s ease;pointer-events:none}
+[data-mode=dark] #boot{background:#081410}
+#boot pre{margin:0;background:linear-gradient(115deg,#ffca80 30%,#fff6d9 49%,#ffca80 68%);background-size:320% 100%;background-clip:text;-webkit-background-clip:text;color:transparent;animation:scan 1.6s linear infinite;font:700 min(1.6vw,1.18vh,6px)/1.02 'Courier New',monospace;letter-spacing:0;white-space:pre}
+#boot span{margin:24px 0 12px;font:bold 11px/1.2 monospace;letter-spacing:.23em;color:#faf7ea}
+#boot i{width:122px;height:2px;background:#ffffff20;overflow:hidden}
+#boot i:after{content:'';display:block;width:42%;height:100%;background:#ffca80;animation:travel 1.2s ease-in-out infinite}
+#boot.ready{opacity:0}
+@keyframes travel{from{transform:translateX(-105%)}to{transform:translateX(250%)}}
+@keyframes scan{from{background-position:100% 0}to{background-position:0 0}}
+@media(prefers-reduced-motion:reduce){#boot,#boot pre,#boot i:after{animation:none;transition:none}}
+</style>
+<script>try{document.documentElement.dataset.mode=localStorage.getItem('db-theme')||'light'}catch{}</script>
+</head><body>
+<div id="boot" role="status" aria-label="Loading Decoding Brands"><pre aria-hidden="true">MARK</pre><span>DECODING BRANDS</span><i></i></div>
+<noscript><style>#boot{display:none}</style>Please enable JavaScript to open Asset Vault.</noscript>

@@ -1,1 +1,1 @@
-{"buildCommand":"node build-ather.cjs","outputDirectory":"dist"}
+{"buildCommand":"node build-ather.cjs","outputDirectory":"dist","headers":[{"source":"/vault/(.*)","headers":[{"key":"Cache-Control","value":"public,max-age=31536000,immutable"}]}]}
