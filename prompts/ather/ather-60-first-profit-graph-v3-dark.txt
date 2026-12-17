@@ -1,0 +1,20 @@
+Recreate “First profit · Large labels” for the Ather Energy film.
+Large period labels separate annual and quarterly results.
+
+Use a 3840 × 2160 composition at 29.97 fps for 368 frames (12.28 seconds). Match the reference framing, black levels and type sizes. Use Tanker for condensed headings and Poppins Medium for supporting text where they match the reference.
+
+Key poses
+Reach each pose by the approximate time below. Start the motion before each cue, ease into the pose and keep the final layout readable through the last frame.
+
+01.12s   Centre 26th October over 2026.
+02.38s   Slide the tiles down together.
+03.38s   Draw the scale and large FY26 label.
+04.62s   Grow the textured loss to −₹517.2 cr.
+06.62s   Place −₹51.1 cr under the smaller red bar.
+09.62s   Raise the thin Q2 green strip.
+11.88s   Lock +₹1.26 cr above it with generous label spacing.
+
+Keep the year labels fixed. Animate each bar from its baseline with a matte so its texture stays at a constant scale. Use tabular numerals and preserve the source axis intervals. Preserve the original wording, Indian number formatting and colours. Use the source audio at its original timing. Deliver a 4K H.264 render and an editable composition with the assets linked.
+
+Reference video
+https://drive.google.com/file/d/19xGeWUrEUfsWmv95TnLMqhs5u_5g7a2C/view

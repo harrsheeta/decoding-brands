@@ -1,0 +1,21 @@
+Recreate “Pre-orders · Factory grid” for the Ather Energy film.
+A line from Maharashtra opens into a wider manufacturing grid.
+
+Use a 3840 × 2160 composition at 29.97 fps for 702 frames (23.42 seconds). Match the reference framing, black levels and type sizes. Use Tanker for condensed headings and Poppins Medium for supporting text where they match the reference.
+
+Key poses
+Reach each pose by the approximate time below. Start the motion before each cue, ease into the pose and keep the final layout readable through the last frame.
+
+02.62s   Advance the glowing date marker.
+05.12s   Land 1.8 lakh beside the fleet.
+09.62s   Add 35,000 per month below.
+14.12s   Separate the red overflow columns and show 25,000.
+16.38s   Follow the map leader to Maharashtra.
+17.88s   Extend the pin line to BIGGEST FACTORY.
+19.88s   Follow the line into a fresh scooter grid.
+23.12s   Complete the expanded fleet beside 5 LAKH+ scooters a year.
+
+Use separate state masks on one registered India outline. Keep state boundaries visible. Draw the leader outward from the selected region and align the receiving panel to its endpoint. Preserve the original wording, Indian number formatting and colours. Use the source audio at its original timing. Deliver a 4K H.264 render and an editable composition with the assets linked.
+
+Reference video
+https://drive.google.com/file/d/1FoKwftkUY0uaB-jkobl0UayzYopBGmNw/view

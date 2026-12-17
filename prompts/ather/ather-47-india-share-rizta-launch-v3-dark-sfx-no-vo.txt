@@ -1,0 +1,22 @@
+Recreate “Market share to Rizta launch” for the Ather Energy film.
+A state map becomes a pie chart, then a full-screen product reveal.
+
+Use a 3840 × 2160 composition at 29.97 fps for 404 frames (13.48 seconds). Match the reference framing, black levels and type sizes. Use Tanker for condensed headings and Poppins Medium for supporting text where they match the reference.
+
+Key poses
+Reach each pose by the approximate time below. Start the motion before each cue, ease into the pose and keep the final layout readable through the last frame.
+
+01.12s   Fade up India with subtle state outlines.
+02.62s   Fill Maharashtra first.
+04.62s   Add adjacent states in sequence and label them.
+06.38s   Draw the leader to a market share card.
+07.62s   Animate a 4% green wedge against grey.
+08.38s   Collapse onto a timeline.
+10.12s   Raise the APR 2024 product window.
+11.38s   Enlarge it smoothly around the scooter.
+13.12s   Finish full bleed with RIZTA behind the vehicle.
+
+Use separate state masks on one registered India outline. Keep state boundaries visible. Draw the leader outward from the selected region and align the receiving panel to its endpoint. Preserve the original wording, Indian number formatting and colours. Use the source audio at its original timing. Deliver a 4K H.264 render and an editable composition with the assets linked.
+
+Reference video
+https://drive.google.com/file/d/1mdcHuinCo2OcDfMEVecifDGPZ1S4uj8k/view

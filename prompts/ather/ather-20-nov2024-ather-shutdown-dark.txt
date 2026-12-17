@@ -1,0 +1,18 @@
+Recreate “Shutdown timeline · Original” for the Ather Energy film.
+A loan card slides away as the Ather wordmark turns red.
+
+Use a 3840 × 2160 composition at 29.97 fps for 98 frames (3.27 seconds). Match the reference framing, black levels and type sizes. Use Tanker for condensed headings and Poppins Medium for supporting text where they match the reference.
+
+Key poses
+Reach each pose by the approximate time below. Start the motion before each cue, ease into the pose and keep the final layout readable through the last frame.
+
+00.12s   Pin the personal loan card over October.
+00.62s   Track the dot to November.
+01.38s   Reveal footage through the ATHER lettering.
+01.88s   Resolve the letters to white.
+02.88s   Flood the wordmark red and hold.
+
+Parent all date ticks and cards to one track. Ease the track into each stop before revealing the attached panel. Keep strokes and dates sharp during the pullback. Preserve the original wording, Indian number formatting and colours. Use the source audio at its original timing. Deliver a 4K H.264 render and an editable composition with the assets linked.
+
+Reference video
+https://drive.google.com/file/d/1SO222nFSffTJoYHM-5IYH4o_t8yTr2Nn/view

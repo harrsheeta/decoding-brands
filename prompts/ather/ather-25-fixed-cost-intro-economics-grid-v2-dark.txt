@@ -1,0 +1,22 @@
+Recreate “Fixed costs · Expense breakdown” for the Ather Energy film.
+Three footage panels show what the fixed costs cover.
+
+Use a 3840 × 2160 composition at 29.97 fps for 744 frames (24.82 seconds). Match the reference framing, black levels and type sizes. Use Tanker for condensed headings and Poppins Medium for supporting text where they match the reference.
+
+Key poses
+Reach each pose by the approximate time below. Start the motion before each cue, ease into the pose and keep the final layout readable through the last frame.
+
+02.38s   Set ₹100 crore above Ather.
+05.12s   Introduce the three expense windows below.
+08.12s   Build a narrow fleet from individual cells.
+10.12s   Isolate the upper example and count to ₹10 lakh.
+13.12s   Clear the leader and refill the cells.
+17.12s   Link the lower example to ₹10,000.
+19.88s   Open a vertical stack of factory, engineer and office footage.
+22.38s   Collapse the footage into a forked connector.
+24.62s   Compare 1,000 and 1 lakh scooters with scaled cash stacks.
+
+Separate product cutouts, typography and footage into editable layers. Anchor connectors to their targets and reveal them from origin to destination. Keep product proportions fixed. Preserve the original wording, Indian number formatting and colours. Use the source audio at its original timing. Deliver a 4K H.264 render and an editable composition with the assets linked.
+
+Reference video
+https://drive.google.com/file/d/1Qc9hxhY0rzHqX5_I4o_OkSBGMbcDKgvO/view

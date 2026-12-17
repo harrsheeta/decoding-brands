@@ -1,0 +1,19 @@
+Recreate “EV sales · Banknote texture” for the Ather Energy film.
+Textured bars compare two years of electric vehicle sales.
+
+Use a 3840 × 2160 composition at 29.97 fps for 400 frames (13.35 seconds). Match the reference framing, black levels and type sizes. Use Tanker for condensed headings and Poppins Medium for supporting text where they match the reference.
+
+Key poses
+Reach each pose by the approximate time below. Start the motion before each cue, ease into the pose and keep the final layout readable through the last frame.
+
+01.38s   Draw the vertical sales scale.
+03.38s   Mask currency artwork inside the rising green bar.
+05.62s   Place ~1 lakh over the texture.
+07.62s   Set the white scooter on its upper edge.
+10.12s   Start the short red column under 2014–15.
+12.88s   Settle 16,000 above the red bar.
+
+Keep the year labels fixed. Animate each bar from its baseline with a matte so its texture stays at a constant scale. Use tabular numerals and preserve the source axis intervals. Preserve the original wording, Indian number formatting and colours. Use the source audio at its original timing. Deliver a 4K H.264 render and an editable composition with the assets linked.
+
+Reference video
+https://drive.google.com/file/d/1kPJJgUscoeaxWbWWhHwvb91aatORKf_O/view

@@ -1,0 +1,20 @@
+Recreate “Daily output to market value” for the Ather Energy film.
+An overhead fleet gives way to a three-date market value chart.
+
+Use a 3840 × 2160 composition at 29.97 fps for 406 frames (13.55 seconds). Match the reference framing, black levels and type sizes. Use Tanker for condensed headings and Poppins Medium for supporting text where they match the reference.
+
+Key poses
+Reach each pose by the approximate time below. Start the motion before each cue, ease into the pose and keep the final layout readable through the last frame.
+
+01.38s   Align the two founders above the overhead scooter grid.
+03.88s   Count production up along the right edge.
+05.88s   Hold 1,000+ next to the full grid.
+08.12s   Push a mint patterned strip in from the left under Profitable.
+09.38s   Replace the grid with axes and an IPO baseline.
+10.88s   Grow successive bars with scooter cutouts clipped at the edges.
+12.88s   Finish above ₹75,000 cr with the red scooter in front.
+
+Keep the year labels fixed. Animate each bar from its baseline with a matte so its texture stays at a constant scale. Use tabular numerals and preserve the source axis intervals. Preserve the original wording, Indian number formatting and colours. Use the source audio at its original timing. Deliver a 4K H.264 render and an editable composition with the assets linked.
+
+Reference video
+https://drive.google.com/file/d/1qiczv1k8aXZ0D5QgYvfdmszE3sp03wmT/view

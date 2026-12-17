@@ -1,0 +1,20 @@
+Recreate “Pre-orders · Factory map” for the Ather Energy film.
+Monthly order overflow leads to a factory pin in Maharashtra.
+
+Use a 3840 × 2160 composition at 29.97 fps for 702 frames (23.42 seconds). Match the reference framing, black levels and type sizes. Use Tanker for condensed headings and Poppins Medium for supporting text where they match the reference.
+
+Key poses
+Reach each pose by the approximate time below. Start the motion before each cue, ease into the pose and keep the final layout readable through the last frame.
+
+02.62s   Carry the timeline dot toward September.
+04.88s   Assemble the scooter matrix beside 1.8 lakh.
+09.38s   Add Hosur capacity of 35,000 per month.
+13.88s   Colour the overflow red and isolate 25,000 extra orders.
+16.38s   Cut to a dark India map with a fine leader.
+18.88s   Fill Maharashtra green and drop the location pin.
+23.12s   Hold the map while 5 LAKH+ resolves in the right panel.
+
+Use separate state masks on one registered India outline. Keep state boundaries visible. Draw the leader outward from the selected region and align the receiving panel to its endpoint. Preserve the original wording, Indian number formatting and colours. Use the source audio at its original timing. Deliver a 4K H.264 render and an editable composition with the assets linked.
+
+Reference video
+https://drive.google.com/file/d/1lxDzO1NLZPf8njf3518_ze7kL0oIxyQt/view

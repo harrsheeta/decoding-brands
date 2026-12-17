@@ -1,0 +1,18 @@
+Recreate “Shutdown timeline · Enlarged date” for the Ather Energy film.
+A larger November date anchors a red wordmark reveal.
+
+Use a 3840 × 2160 composition at 29.97 fps for 98 frames (3.27 seconds). Match the reference framing, black levels and type sizes. Use Tanker for condensed headings and Poppins Medium for supporting text where they match the reference.
+
+Key poses
+Reach each pose by the approximate time below. Start the motion before each cue, ease into the pose and keep the final layout readable through the last frame.
+
+00.12s   Start with the October loan card over a dotted field.
+00.62s   Slide the date track left under the marker.
+01.38s   Mask product imagery into the ATHER wordmark.
+01.88s   Flash the lettering white.
+02.88s   Hold red ATHER above the enlarged NOV 2024 label.
+
+Parent all date ticks and cards to one track. Ease the track into each stop before revealing the attached panel. Keep strokes and dates sharp during the pullback. Preserve the original wording, Indian number formatting and colours. Use the source audio at its original timing. Deliver a 4K H.264 render and an editable composition with the assets linked.
+
+Reference video
+https://drive.google.com/file/d/1_lMs97GQjNf5zMnzXDPFOAXt4rndCksL/view

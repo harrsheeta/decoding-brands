@@ -1,0 +1,20 @@
+Recreate “Founders to production · Experimental” for the Ather Energy film.
+A showroom push-in cuts to an overhead production count.
+
+Use a 3840 × 2160 composition at 29.97 fps for 384 frames (12.81 seconds). Match the reference framing, black levels and type sizes. Use Tanker for condensed headings and Poppins Medium for supporting text where they match the reference.
+
+Key poses
+Reach each pose by the approximate time below. Start the motion before each cue, ease into the pose and keep the final layout readable through the last frame.
+
+00.38s   Reveal the showroom fascia.
+01.38s   Track down to the two founders.
+02.88s   Cut closer with red name tabs locked above each face.
+04.38s   Match cut the pair to an overhead view.
+06.12s   Fill the parking grid beneath them.
+08.62s   Ease the daily counter into 1,000+.
+12.12s   Slide in the yellow patterned profitability column.
+
+Separate product cutouts, typography and footage into editable layers. Anchor connectors to their targets and reveal them from origin to destination. Keep product proportions fixed. Preserve the original wording, Indian number formatting and colours. Use the source audio at its original timing. Deliver a 4K H.264 render and an editable composition with the assets linked.
+
+Reference video
+https://drive.google.com/file/d/1NRGTq1kFfJnQAiaKxMv_V2r1-u_HUfHC/view

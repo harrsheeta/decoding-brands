@@ -1,0 +1,20 @@
+Recreate “Unit economics · Tanker draft” for the Ather Energy film.
+Cash callouts compare fixed costs at two production volumes.
+
+Use a 3840 × 2160 composition at 29.97 fps for 569 frames (18.99 seconds). Match the reference framing, black levels and type sizes. Use Tanker for condensed headings and Poppins Medium for supporting text where they match the reference.
+
+Key poses
+Reach each pose by the approximate time below. Start the motion before each cue, ease into the pose and keep the final layout readable through the last frame.
+
+00.62s   Hold a small white Ather logo on black.
+02.62s   Flash individual tiles into a narrow fleet.
+05.12s   Call out one upper scooter with a cash stack.
+07.62s   Restore the grid with scattered light passes.
+11.62s   Draw a lower leader to a smaller sum.
+14.38s   Return to full brightness.
+18.38s   Fork the line to compare fewer scooters with one lakh units.
+
+Separate product cutouts, typography and footage into editable layers. Anchor connectors to their targets and reveal them from origin to destination. Keep product proportions fixed. Preserve the original wording, Indian number formatting and colours. Use the source audio at its original timing. Deliver a 4K H.264 render and an editable composition with the assets linked.
+
+Reference video
+https://drive.google.com/file/d/1CmeahF08kKJ81EN_-NBiQ2XP_jydvUOe/view

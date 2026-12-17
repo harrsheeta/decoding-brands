@@ -1,0 +1,20 @@
+Recreate “Battery warranty” for the Ather Energy film.
+A real battery pack and a segmented meter show the replacement threshold.
+
+Use a 3840 × 2160 composition at 29.97 fps for 360 frames (12.01 seconds). Match the reference framing, black levels and type sizes. Use Tanker for condensed headings and Poppins Medium for supporting text where they match the reference.
+
+Key poses
+Reach each pose by the approximate time below. Start the motion before each cue, ease into the pose and keep the final layout readable through the last frame.
+
+02.38s   Anchor the battery on the left and extend a fine line.
+03.38s   Set 10 YEARS in the upper box.
+04.38s   Add OR and 1 LAKH KM beneath.
+06.38s   Replace both boxes with one segmented health meter.
+08.38s   Dip to 64% below the fixed 70% marker and tint the pack red.
+10.62s   Refill to 100% and restore the original pack lighting.
+11.88s   Reveal FREE and REPLACED below the gauge.
+
+Separate product cutouts, typography and footage into editable layers. Anchor connectors to their targets and reveal them from origin to destination. Keep product proportions fixed. Preserve the original wording, Indian number formatting and colours. Use the source audio at its original timing. Deliver a 4K H.264 render and an editable composition with the assets linked.
+
+Reference video
+https://drive.google.com/file/d/1vpPlKxdvLNqLOHjnYulul76_IG_wb49g/view

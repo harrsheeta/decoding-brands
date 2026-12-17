@@ -1,0 +1,20 @@
+Recreate “First profit · Extended hold” for the Ather Energy film.
+A longer pause separates the losses from the first profit.
+
+Use a 3840 × 2160 composition at 29.97 fps for 368 frames (12.28 seconds). Match the reference framing, black levels and type sizes. Use Tanker for condensed headings and Poppins Medium for supporting text where they match the reference.
+
+Key poses
+Reach each pose by the approximate time below. Start the motion before each cue, ease into the pose and keep the final layout readable through the last frame.
+
+01.38s   Hold the 2026 date tiles level.
+02.38s   Lower the date out of frame.
+04.12s   Drop the textured FY26 column to −₹517.2 cr.
+05.88s   Set Q1 FY27 at −₹51.1 cr.
+08.38s   Hold the empty Q2 position so the comparison reads.
+09.62s   Reveal the green strip first.
+11.88s   Resolve FIRST PROFIT and +₹1.26 cr.
+
+Keep the year labels fixed. Animate each bar from its baseline with a matte so its texture stays at a constant scale. Use tabular numerals and preserve the source axis intervals. Preserve the original wording, Indian number formatting and colours. Use the source audio at its original timing. Deliver a 4K H.264 render and an editable composition with the assets linked.
+
+Reference video
+https://drive.google.com/file/d/1c7jSendbAuRyzYU3t3eGT6CrtcRHaSMs/view

@@ -1,0 +1,18 @@
+Recreate “Rizta · Three of four” for the Ather Energy film.
+Four scooters and a bracket show the Rizta share of sales.
+
+Use a 3840 × 2160 composition at 29.97 fps for 176 frames (5.87 seconds). Match the reference framing, black levels and type sizes. Use Tanker for condensed headings and Poppins Medium for supporting text where they match the reference.
+
+Key poses
+Reach each pose by the approximate time below. Start the motion before each cue, ease into the pose and keep the final layout readable through the last frame.
+
+00.38s   Start the rule under APR 2024.
+01.38s   Extend to FY 2026 and raise a leader.
+02.38s   Reveal four overhead scooters in a thin frame.
+04.12s   Sweep a brief light across the group.
+05.62s   Bracket the first three under RIZTA and dim the fourth.
+
+Parent all date ticks and cards to one track. Ease the track into each stop before revealing the attached panel. Keep strokes and dates sharp during the pullback. Preserve the original wording, Indian number formatting and colours. Use the source audio at its original timing. Deliver a 4K H.264 render and an editable composition with the assets linked.
+
+Reference video
+https://drive.google.com/file/d/1dtQItoE_Pq6cyDMTn24O28Gen8SZhD5X/view

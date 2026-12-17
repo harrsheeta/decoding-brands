@@ -1,0 +1,20 @@
+Recreate “Cost versus selling price” for the Ather Energy film.
+Two cash stacks explain why each scooter turns red.
+
+Use a 3840 × 2160 composition at 29.97 fps for 418 frames (13.95 seconds). Match the reference framing, black levels and type sizes. Use Tanker for condensed headings and Poppins Medium for supporting text where they match the reference.
+
+Key poses
+Reach each pose by the approximate time below. Start the motion before each cue, ease into the pose and keep the final layout readable through the last frame.
+
+01.62s   Populate four columns of overhead scooters with staggered flashes.
+03.88s   Dim the grid except one scooter and draw its leader to Cost to make.
+05.12s   Stack cash to show ₹3–5 lakh.
+07.88s   Branch a second scooter to Customer pays.
+09.62s   Lock ₹1.25 lakh and restore the grid.
+12.12s   Sweep through the rows in red.
+13.62s   Hold the fully red grid against both green stacks.
+
+Separate product cutouts, typography and footage into editable layers. Anchor connectors to their targets and reveal them from origin to destination. Keep product proportions fixed. Preserve the original wording, Indian number formatting and colours. Use the source audio at its original timing. Deliver a 4K H.264 render and an editable composition with the assets linked.
+
+Reference video
+https://drive.google.com/file/d/1wtW5NVTNatoRn8Gpy4QDlX4-pVIVvff0/view

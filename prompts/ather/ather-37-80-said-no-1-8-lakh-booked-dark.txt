@@ -1,0 +1,20 @@
+Recreate “80 rejections to 1.8 lakh bookings” for the Ather Energy film.
+A grid of investor rejections pulls back into a timeline of bookings.
+
+Use a 3840 × 2160 composition at 29.97 fps for 270 frames (9.01 seconds). Match the reference framing, black levels and type sizes. Use Tanker for condensed headings and Poppins Medium for supporting text where they match the reference.
+
+Key poses
+Reach each pose by the approximate time below. Start the motion before each cue, ease into the pose and keep the final layout readable through the last frame.
+
+01.12s   Set 2014 beside eight rows of ten portraits.
+02.38s   Sweep red crosses across the faces in reading order.
+03.12s   Land SAID NO as the last row turns red.
+03.62s   Pull back to a miniature card above the timeline.
+04.62s   Move the marker forward to 2026.
+06.12s   Replace portraits with overhead scooters.
+08.62s   Lock 1.8 LAKH above the three-month booking caption.
+
+Parent all date ticks and cards to one track. Ease the track into each stop before revealing the attached panel. Keep strokes and dates sharp during the pullback. Preserve the original wording, Indian number formatting and colours. Use the source audio at its original timing. Deliver a 4K H.264 render and an editable composition with the assets linked.
+
+Reference video
+https://drive.google.com/file/d/1mIfgC72G7_46SkcpnEh-Gx3QzI6Bk5yx/view

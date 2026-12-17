@@ -1,0 +1,19 @@
+Recreate “EV sales · Plain bars” for the Ather Energy film.
+A scooter perched on the first bar makes the fall in EV sales easy to read.
+
+Use a 3840 × 2160 composition at 29.97 fps for 400 frames (13.35 seconds). Match the reference framing, black levels and type sizes. Use Tanker for condensed headings and Poppins Medium for supporting text where they match the reference.
+
+Key poses
+Reach each pose by the approximate time below. Start the motion before each cue, ease into the pose and keep the final layout readable through the last frame.
+
+01.38s   Establish the zero line and 2011–12 tick.
+03.38s   Grow a flat green column from its foot.
+05.38s   Set ~1 lakh inside the bar.
+07.62s   Park a white scooter on its top edge.
+09.38s   Extend the axis to 2014–15.
+12.62s   Raise the short red bar and settle 16,000 above it.
+
+Keep the year labels fixed. Animate each bar from its baseline with a matte so its texture stays at a constant scale. Use tabular numerals and preserve the source axis intervals. Preserve the original wording, Indian number formatting and colours. Use the source audio at its original timing. Deliver a 4K H.264 render and an editable composition with the assets linked.
+
+Reference video
+https://drive.google.com/file/d/1XxY3ifRSIo5_GiyDS_85MNPNOArZJTD3/view

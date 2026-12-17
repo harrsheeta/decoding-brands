@@ -1,0 +1,19 @@
+Recreate “First profit · Flip date” for the Ather Energy film.
+Flipping calendar tiles introduce the first quarter above zero.
+
+Use a 3840 × 2160 composition at 29.97 fps for 294 frames (9.81 seconds). Match the reference framing, black levels and type sizes. Use Tanker for condensed headings and Poppins Medium for supporting text where they match the reference.
+
+Key poses
+Reach each pose by the approximate time below. Start the motion before each cue, ease into the pose and keep the final layout readable through the last frame.
+
+00.38s   Centre four tiles under 26th October.
+01.12s   Flip the leading tile through scooter footage.
+02.62s   Replace the tiles with a horizontal zero line.
+04.12s   Drop the FY26 loss bar below zero.
+05.88s   Add the shallow Q1 FY27 loss beside it.
+09.12s   Lift a narrow green Q2 strip above zero and label +₹1.26 cr.
+
+Keep the year labels fixed. Animate each bar from its baseline with a matte so its texture stays at a constant scale. Use tabular numerals and preserve the source axis intervals. Preserve the original wording, Indian number formatting and colours. Use the source audio at its original timing. Deliver a 4K H.264 render and an editable composition with the assets linked.
+
+Reference video
+https://drive.google.com/file/d/10UG7RcoezIDF3CK4KyDM1gGhhqEngWQQ/view

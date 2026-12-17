@@ -1,0 +1,22 @@
+Recreate “2015–16 · Article to S340” for the Ather Energy film.
+An article highlight returns to a ruler before the S340 reveal.
+
+Use a 3840 × 2160 composition at 29.97 fps for 403 frames (13.45 seconds). Match the reference framing, black levels and type sizes. Use Tanker for condensed headings and Poppins Medium for supporting text where they match the reference.
+
+Key poses
+Reach each pose by the approximate time below. Start the motion before each cue, ease into the pose and keep the final layout readable through the last frame.
+
+00.62s   Centre 2015 on a fine tick ruler.
+02.38s   Bring the article forward in a rounded browser frame.
+03.62s   Scroll to the target sentence and start a yellow wipe.
+05.12s   Hold the highlighted sentence still.
+06.62s   Shrink the browser back to a timeline thumbnail.
+07.62s   Move 2016 to centre.
+08.88s   Expand scooter footage inside a rounded window.
+11.12s   Let the studio shot fill the screen.
+13.12s   Cut to the sunset Ather S340 lockup.
+
+Parent all date ticks and cards to one track. Ease the track into each stop before revealing the attached panel. Keep strokes and dates sharp during the pullback. Preserve the original wording, Indian number formatting and colours. Use the source audio at its original timing. Deliver a 4K H.264 render and an editable composition with the assets linked.
+
+Reference video
+https://drive.google.com/file/d/1s1HZXJ92cVVW8BiAdTxr4BqRa-RQLCrN/view

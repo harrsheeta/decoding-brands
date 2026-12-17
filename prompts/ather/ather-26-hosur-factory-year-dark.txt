@@ -1,0 +1,20 @@
+Recreate “Hosur · January 2021” for the Ather Energy film.
+A dated location card opens into a factory capacity comparison.
+
+Use a 3840 × 2160 composition at 29.97 fps for 410 frames (13.68 seconds). Match the reference framing, black levels and type sizes. Use Tanker for condensed headings and Poppins Medium for supporting text where they match the reference.
+
+Key poses
+Reach each pose by the approximate time below. Start the motion before each cue, ease into the pose and keep the final layout readable through the last frame.
+
+00.62s   Overlay JAN 2021 on moving scooter footage.
+01.62s   Drop the footage to black while holding the date.
+03.62s   Enclose the smaller date with the factory and Hosur location.
+05.62s   Replace the date with a four-column grid and capacity label.
+08.12s   Expand the fleet to illustrate 1 lakh a year.
+11.38s   Isolate one cell and build the lower cash stack.
+13.38s   Add the upper single note for comparison.
+
+Parent all date ticks and cards to one track. Ease the track into each stop before revealing the attached panel. Keep strokes and dates sharp during the pullback. Preserve the original wording, Indian number formatting and colours. Use the source audio at its original timing. Deliver a 4K H.264 render and an editable composition with the assets linked.
+
+Reference video
+https://drive.google.com/file/d/18ON0NXQ5IrhADVR6YMSKXtPmiK00EFpS/view

@@ -1,0 +1,22 @@
+Recreate “Fixed costs · Original” for the Ather Energy film.
+A fixed expense spreads across a growing fleet.
+
+Use a 3840 × 2160 composition at 29.97 fps for 744 frames (24.82 seconds). Match the reference framing, black levels and type sizes. Use Tanker for condensed headings and Poppins Medium for supporting text where they match the reference.
+
+Key poses
+Reach each pose by the approximate time below. Start the motion before each cue, ease into the pose and keep the final layout readable through the last frame.
+
+00.88s   Reveal the small Ather emblem at centre.
+02.88s   Set ₹100 crore above it.
+04.88s   Fan out the expense footage along a thin rule.
+08.12s   Replace the logo with the overhead fleet.
+10.12s   Trace one scooter to the upper cash panel.
+13.38s   Reset to the full fleet.
+17.12s   Trace a lower scooter to the smaller cost.
+19.88s   Restore every scooter before pulling back.
+24.38s   Split the line into two cost comparisons.
+
+Separate product cutouts, typography and footage into editable layers. Anchor connectors to their targets and reveal them from origin to destination. Keep product proportions fixed. Preserve the original wording, Indian number formatting and colours. Use the source audio at its original timing. Deliver a 4K H.264 render and an editable composition with the assets linked.
+
+Reference video
+https://drive.google.com/file/d/13mKV6V1sLy_g1pZjX1eLYQ4L8cJ3B-TC/view

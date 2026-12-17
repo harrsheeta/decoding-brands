@@ -1,0 +1,21 @@
+Recreate “The Bansals’ offer” for the Ather Energy film.
+The original ask rolls into a larger offer before the two investors appear.
+
+Use a 3840 × 2160 composition at 29.97 fps for 429 frames (14.31 seconds). Match the reference framing, black levels and type sizes. Use Tanker for condensed headings and Poppins Medium for supporting text where they match the reference.
+
+Key poses
+Reach each pose by the approximate time below. Start the motion before each cue, ease into the pose and keep the final layout readable through the last frame.
+
+00.62s   Fade up a green halftone disc.
+03.12s   Resolve ₹25,00,000 and ORIGINAL ASK.
+05.88s   Enlarge the disc while rolling digits toward ₹6,00,00,000.
+06.88s   Track sideways past the Flipkart mark.
+08.88s   Isolate Sachin in colour over the monochrome photograph.
+10.12s   Transfer the square mask and name to Binny.
+11.38s   Cut to edge-to-edge scooter detail footage.
+13.62s   Shrink the footage right and return the offer disc on the left.
+
+Separate product cutouts, typography and footage into editable layers. Anchor connectors to their targets and reveal them from origin to destination. Keep product proportions fixed. Preserve the original wording, Indian number formatting and colours. Use the source audio at its original timing. Deliver a 4K H.264 render and an editable composition with the assets linked.
+
+Reference video
+https://drive.google.com/file/d/1Ca7NrUo22zKxB6Om0g_lPM078rFBWVfV/view
